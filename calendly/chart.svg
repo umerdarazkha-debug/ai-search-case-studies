@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" font-family="Inter,Helvetica,Arial,sans-serif" role="img" aria-label="Answers that named Calendly and answers that linked to calendly.com, by engine">
+<rect width="900" height="430" rx="14" fill="#FFFFFF"/>
+<text x="40" y="52" font-size="24" font-weight="700" fill="#16181D">AI names Calendly far more often than it links to it</text>
+<text x="40" y="80" font-size="15" fill="#5B6270">35 answers per engine, 7 buyer questions, United States, 24 December 2026</text>
+<rect x="40" y="100" width="14" height="14" rx="3" fill="#B9C6FF"/><text x="62" y="112" font-size="14" fill="#16181D">Named Calendly</text>
+<rect x="190" y="100" width="14" height="14" rx="3" fill="#2F55F0"/><text x="212" y="112" font-size="14" fill="#16181D">Linked to calendly.com</text>
+<text x="40" y="173" font-size="16" font-weight="600" fill="#16181D">ChatGPT</text>
+<rect x="225" y="145" width="560" height="20" rx="4" fill="#B9C6FF"/>
+<text x="795" y="160" font-size="14" font-weight="600" fill="#16181D">35 of 35</text>
+<rect x="225" y="169" width="560" height="20" rx="4" fill="#2F55F0"/>
+<text x="795" y="184" font-size="14" font-weight="600" fill="#16181D">35 of 35</text>
+<text x="40" y="242" font-size="16" font-weight="600" fill="#16181D">Gemini</text>
+<rect x="225" y="214" width="560" height="20" rx="4" fill="#B9C6FF"/>
+<text x="795" y="229" font-size="14" font-weight="600" fill="#16181D">35 of 35</text>
+<rect x="225" y="238" width="128" height="20" rx="4" fill="#2F55F0"/>
+<text x="363" y="253" font-size="14" font-weight="600" fill="#16181D">8 of 35</text>
+<text x="40" y="311" font-size="16" font-weight="600" fill="#16181D">Google AI Overviews</text>
+<rect x="225" y="283" width="528" height="20" rx="4" fill="#B9C6FF"/>
+<text x="763" y="298" font-size="14" font-weight="600" fill="#16181D">33 of 35</text>
+<rect x="225" y="307" width="448" height="20" rx="4" fill="#2F55F0"/>
+<text x="683" y="322" font-size="14" font-weight="600" fill="#16181D">28 of 35</text>
+<text x="40" y="380" font-size="16" font-weight="600" fill="#16181D">Perplexity</text>
+<rect x="225" y="352" width="512" height="20" rx="4" fill="#B9C6FF"/>
+<text x="747" y="367" font-size="14" font-weight="600" fill="#16181D">32 of 35</text>
+<text x="235" y="391" font-size="14" font-weight="600" fill="#16181D">0 of 35</text>
+</svg>

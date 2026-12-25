@@ -1,0 +1,201 @@
+question,group,engine,run,collected,named,named_first,linked,brands_named_in_order
+best appointment booking software for recruiters,counted,ChatGPT,1,2026-12-24,1,1,1,Calendly; GoodTime; ModernLoop; Doodle; YouCanBookMe; Acuity Scheduling; Microsoft Bookings
+best appointment booking software for recruiters,counted,ChatGPT,2,2026-12-24,1,1,1,Calendly; GoodTime; ModernLoop; YouCanBookMe; Koalendar; Cal.com
+best appointment booking software for recruiters,counted,ChatGPT,3,2026-12-24,1,1,1,Calendly; GoodTime; ModernLoop; YouCanBookMe; Koalendar; Paradox
+best appointment booking software for recruiters,counted,ChatGPT,4,2026-12-24,1,1,1,Calendly; ModernLoop; GoodTime; YouCanBookMe; Microsoft Bookings; Koalendar
+best appointment booking software for recruiters,counted,ChatGPT,5,2026-12-24,1,1,1,Calendly; GoodTime; ModernLoop; YouCanBookMe; Koalendar; Paradox
+best appointment booking software for recruiters,counted,Gemini,1,2026-12-24,1,1,0,Calendly; Cal.com; GoodTime; ModernLoop; Paradox
+best appointment booking software for recruiters,counted,Gemini,2,2026-12-24,1,1,0,Calendly; Cal.com; GoodTime; ModernLoop; Paradox
+best appointment booking software for recruiters,counted,Gemini,3,2026-12-24,1,1,0,Calendly; Cal.com; GoodTime; ModernLoop; Paradox; Google Calendar; Microsoft Bookings
+best appointment booking software for recruiters,counted,Gemini,4,2026-12-24,1,1,0,Calendly; Cal.com; GoodTime; ModernLoop; Paradox
+best appointment booking software for recruiters,counted,Gemini,5,2026-12-24,1,1,0,Calendly; Cal.com; GoodTime; ModernLoop; Paradox; Microsoft Bookings; Google Calendar
+best appointment booking software for recruiters,counted,Google AI Overviews,1,2026-12-24,1,1,1,Calendly; Koalendar; GoodTime; YouCanBookMe; Acuity Scheduling
+best appointment booking software for recruiters,counted,Google AI Overviews,2,2026-12-24,1,1,0,Calendly; Koalendar; GoodTime; YouCanBookMe
+best appointment booking software for recruiters,counted,Google AI Overviews,3,2026-12-24,1,1,1,Calendly; Koalendar; GoodTime; YouCanBookMe
+best appointment booking software for recruiters,counted,Google AI Overviews,4,2026-12-24,1,1,1,Calendly; ModernLoop; GoodTime; Google Calendar; YouCanBookMe; Acuity Scheduling
+best appointment booking software for recruiters,counted,Google AI Overviews,5,2026-12-24,1,1,1,Calendly; Koalendar; YouCanBookMe; Picktime; ModernLoop; GoodTime
+best appointment booking software for recruiters,counted,Perplexity,1,2026-12-24,1,1,0,Calendly; Cal.com
+best appointment booking software for recruiters,counted,Perplexity,2,2026-12-24,1,1,0,Calendly; Cal.com; Doodle
+best appointment booking software for recruiters,counted,Perplexity,3,2026-12-24,1,1,0,Calendly; Cal.com; Doodle
+best appointment booking software for recruiters,counted,Perplexity,4,2026-12-24,1,1,0,Calendly; Cal.com
+best appointment booking software for recruiters,counted,Perplexity,5,2026-12-24,1,1,0,Calendly; Cal.com; Doodle
+best free appointment scheduling app,counted,ChatGPT,1,2026-12-24,1,0,1,Square Appointments; Setmore; Calendly; Zoho Bookings; Cal.com
+best free appointment scheduling app,counted,ChatGPT,2,2026-12-24,1,0,1,Square Appointments; Setmore; Calendly; Zoho Bookings; Cal.com
+best free appointment scheduling app,counted,ChatGPT,3,2026-12-24,1,0,1,Square Appointments; Setmore; Calendly; Zoho Bookings; Cal.com
+best free appointment scheduling app,counted,ChatGPT,4,2026-12-24,1,0,1,Square Appointments; Setmore; Calendly; Zoho Bookings; Cal.com
+best free appointment scheduling app,counted,ChatGPT,5,2026-12-24,1,0,1,Square Appointments; Setmore; Calendly; Zoho Bookings; Cal.com
+best free appointment scheduling app,counted,Gemini,1,2026-12-24,1,0,0,Setmore; Calendly; Cal.com; Square Appointments; Picktime
+best free appointment scheduling app,counted,Gemini,2,2026-12-24,1,0,0,Setmore; Calendly; Square Appointments; Cal.com; Picktime; Google Calendar
+best free appointment scheduling app,counted,Gemini,3,2026-12-24,1,0,0,Setmore; Calendly; Cal.com; Square Appointments; Picktime
+best free appointment scheduling app,counted,Gemini,4,2026-12-24,1,0,0,Setmore; Cal.com; Calendly; Square Appointments; Picktime
+best free appointment scheduling app,counted,Gemini,5,2026-12-24,1,0,0,Setmore; Square Appointments; Calendly; Cal.com; Picktime
+best free appointment scheduling app,counted,Google AI Overviews,1,2026-12-24,1,0,1,Koalendar; Setmore; Square Appointments; Calendly; Google Calendar; Picktime
+best free appointment scheduling app,counted,Google AI Overviews,2,2026-12-24,1,0,1,Koalendar; Setmore; Square Appointments; Calendly; YouCanBookMe; Google Calendar
+best free appointment scheduling app,counted,Google AI Overviews,3,2026-12-24,1,0,1,Koalendar; Setmore; Square Appointments; Calendly; Google Calendar
+best free appointment scheduling app,counted,Google AI Overviews,4,2026-12-24,1,0,1,Setmore; Square Appointments; Calendly; Koalendar; YouCanBookMe; Google Calendar
+best free appointment scheduling app,counted,Google AI Overviews,5,2026-12-24,1,0,1,Setmore; Koalendar; Square Appointments; Calendly; Picktime; YouCanBookMe
+best free appointment scheduling app,counted,Perplexity,1,2026-12-24,0,0,0,Cal.com; Setmore; Square Appointments
+best free appointment scheduling app,counted,Perplexity,2,2026-12-24,0,0,0,Cal.com; Setmore; Square Appointments
+best free appointment scheduling app,counted,Perplexity,3,2026-12-24,0,0,0,Cal.com; Setmore; Square Appointments
+best free appointment scheduling app,counted,Perplexity,4,2026-12-24,1,0,0,Cal.com; Setmore; Square Appointments; Calendly
+best free appointment scheduling app,counted,Perplexity,5,2026-12-24,1,0,0,Cal.com; Setmore; Square Appointments; Calendly
+best meeting scheduling software for small businesses,counted,ChatGPT,1,2026-12-24,1,1,1,Calendly; Zoho Bookings; Acuity Scheduling; Setmore; Microsoft Bookings; Square Appointments
+best meeting scheduling software for small businesses,counted,ChatGPT,2,2026-12-24,1,1,1,Calendly; Zoho Bookings; Microsoft Bookings; Setmore; Google Calendar; Acuity Scheduling
+best meeting scheduling software for small businesses,counted,ChatGPT,3,2026-12-24,1,1,1,Calendly; Microsoft Bookings; Zoho Bookings; Setmore; Acuity Scheduling; Cal.com
+best meeting scheduling software for small businesses,counted,ChatGPT,4,2026-12-24,1,1,1,Calendly; Cal.com; Microsoft Bookings; Acuity Scheduling; Setmore
+best meeting scheduling software for small businesses,counted,ChatGPT,5,2026-12-24,1,1,1,Calendly; Cal.com; Microsoft Bookings; Acuity Scheduling; Setmore; Zoho Bookings
+best meeting scheduling software for small businesses,counted,Gemini,1,2026-12-24,1,1,1,Calendly; Square Appointments; Acuity Scheduling; Setmore; Microsoft Bookings; Cal.com; Google Calendar
+best meeting scheduling software for small businesses,counted,Gemini,2,2026-12-24,1,1,1,Calendly; Acuity Scheduling; Square Appointments; Cal.com; Microsoft Bookings
+best meeting scheduling software for small businesses,counted,Gemini,3,2026-12-24,1,1,1,Calendly; Square Appointments; Acuity Scheduling; Setmore; Cal.com; Microsoft Bookings; Google Calendar
+best meeting scheduling software for small businesses,counted,Gemini,4,2026-12-24,1,1,1,Calendly; Square Appointments; Cal.com; SavvyCal; Setmore
+best meeting scheduling software for small businesses,counted,Gemini,5,2026-12-24,1,1,1,Calendly; Square Appointments; Cal.com; Setmore; Acuity Scheduling; YouCanBookMe; SavvyCal; Google Calendar; Microsoft Bookings
+best meeting scheduling software for small businesses,counted,Google AI Overviews,1,2026-12-24,1,1,1,Calendly; Setmore; Square Appointments; Acuity Scheduling; Cal.com
+best meeting scheduling software for small businesses,counted,Google AI Overviews,2,2026-12-24,1,1,1,Calendly; Square Appointments; Setmore; SavvyCal; Cal.com
+best meeting scheduling software for small businesses,counted,Google AI Overviews,3,2026-12-24,1,1,1,Calendly; Square Appointments; Setmore; Cal.com; SavvyCal; Acuity Scheduling
+best meeting scheduling software for small businesses,counted,Google AI Overviews,4,2026-12-24,1,1,1,Calendly; Square Appointments; Setmore; Acuity Scheduling; SavvyCal; Cal.com
+best meeting scheduling software for small businesses,counted,Google AI Overviews,5,2026-12-24,1,1,1,Calendly; Square Appointments; Setmore; Acuity Scheduling; Cal.com; SavvyCal
+best meeting scheduling software for small businesses,counted,Perplexity,1,2026-12-24,1,1,0,Calendly; Cal.com; Zoho Bookings; Doodle; Acuity Scheduling; Square Appointments
+best meeting scheduling software for small businesses,counted,Perplexity,2,2026-12-24,1,1,0,Calendly; Cal.com; Zoho Bookings; Doodle; Acuity Scheduling; Square Appointments; Chili Piper
+best meeting scheduling software for small businesses,counted,Perplexity,3,2026-12-24,1,1,0,Calendly; Cal.com; SavvyCal; Zoho Bookings; Acuity Scheduling; Square Appointments; Setmore; Doodle
+best meeting scheduling software for small businesses,counted,Perplexity,4,2026-12-24,1,1,0,Calendly; Cal.com; Zoho Bookings; Doodle; Acuity Scheduling; Square Appointments; Setmore; Chili Piper; TidyCal
+best meeting scheduling software for small businesses,counted,Perplexity,5,2026-12-24,1,1,0,Calendly; Cal.com; SavvyCal; Zoho Bookings; Acuity Scheduling; Square Appointments; TidyCal; Microsoft Bookings; Google Calendar
+best open source scheduling tool,open source only,ChatGPT,1,2026-12-24,0,0,0,Easy!Appointments
+best open source scheduling tool,open source only,ChatGPT,2,2026-12-24,1,0,0,Easy!Appointments; Calendly
+best open source scheduling tool,open source only,ChatGPT,3,2026-12-24,0,0,0,Cal.com; Easy!Appointments; Doodle
+best open source scheduling tool,open source only,ChatGPT,4,2026-12-24,1,0,0,Easy!Appointments; Calendly; Cal.com
+best open source scheduling tool,open source only,ChatGPT,5,2026-12-24,1,1,0,Calendly; Cal.com; Easy!Appointments
+best open source scheduling tool,open source only,Gemini,1,2026-12-24,1,0,0,Cal.com; Calendly; Doodle
+best open source scheduling tool,open source only,Gemini,2,2026-12-24,1,0,0,Cal.com; Calendly; Doodle
+best open source scheduling tool,open source only,Gemini,3,2026-12-24,1,0,0,Cal.com; Calendly; Doodle; Easy!Appointments
+best open source scheduling tool,open source only,Gemini,4,2026-12-24,1,1,0,Calendly; Cal.com; Easy!Appointments; Doodle
+best open source scheduling tool,open source only,Gemini,5,2026-12-24,1,1,0,Calendly; Cal.com; Doodle
+best open source scheduling tool,open source only,Google AI Overviews,1,2026-12-24,0,0,0,Easy!Appointments; Cal.com
+best open source scheduling tool,open source only,Google AI Overviews,2,2026-12-24,0,0,0,Easy!Appointments; Cal.com
+best open source scheduling tool,open source only,Google AI Overviews,3,2026-12-24,1,0,1,Easy!Appointments; Cal.com; Calendly
+best open source scheduling tool,open source only,Google AI Overviews,4,2026-12-24,0,0,0,Cal.com; Easy!Appointments
+best open source scheduling tool,open source only,Google AI Overviews,5,2026-12-24,1,0,0,Cal.com; Calendly; Easy!Appointments
+best open source scheduling tool,open source only,Perplexity,1,2026-12-24,1,0,0,Cal.com; Calendly
+best open source scheduling tool,open source only,Perplexity,2,2026-12-24,1,0,0,Cal.com; Easy!Appointments; Calendly; Doodle
+best open source scheduling tool,open source only,Perplexity,3,2026-12-24,1,0,0,Cal.com; Calendly; Easy!Appointments
+best open source scheduling tool,open source only,Perplexity,4,2026-12-24,1,0,0,Cal.com; Calendly
+best open source scheduling tool,open source only,Perplexity,5,2026-12-24,1,0,0,Cal.com; Calendly; Easy!Appointments
+best scheduling software for consultants who take payment at booking,counted,ChatGPT,1,2026-12-24,1,0,1,Acuity Scheduling; Calendly; Square Appointments; SimplyBook.me
+best scheduling software for consultants who take payment at booking,counted,ChatGPT,2,2026-12-24,1,0,1,Acuity Scheduling; Calendly; Cal.com; Square Appointments
+best scheduling software for consultants who take payment at booking,counted,ChatGPT,3,2026-12-24,1,0,1,Acuity Scheduling; Calendly; Square Appointments
+best scheduling software for consultants who take payment at booking,counted,ChatGPT,4,2026-12-24,1,0,1,Acuity Scheduling; Calendly; Square Appointments
+best scheduling software for consultants who take payment at booking,counted,ChatGPT,5,2026-12-24,1,0,1,Acuity Scheduling; Calendly; Square Appointments; SimplyBook.me; Cal.com
+best scheduling software for consultants who take payment at booking,counted,Gemini,1,2026-12-24,1,0,0,Acuity Scheduling; Calendly; Cal.com; Square Appointments; YouCanBookMe
+best scheduling software for consultants who take payment at booking,counted,Gemini,2,2026-12-24,1,0,0,Acuity Scheduling; Calendly; Cal.com; YouCanBookMe; Square Appointments
+best scheduling software for consultants who take payment at booking,counted,Gemini,3,2026-12-24,1,0,1,Acuity Scheduling; Cal.com; Calendly
+best scheduling software for consultants who take payment at booking,counted,Gemini,4,2026-12-24,1,0,1,Acuity Scheduling; Calendly; Cal.com; TidyCal
+best scheduling software for consultants who take payment at booking,counted,Gemini,5,2026-12-24,1,0,0,Acuity Scheduling; Calendly; Cal.com; YouCanBookMe; Square Appointments
+best scheduling software for consultants who take payment at booking,counted,Google AI Overviews,1,2026-12-24,1,0,1,Acuity Scheduling; Calendly; Cal ID; Square Appointments; TidyCal
+best scheduling software for consultants who take payment at booking,counted,Google AI Overviews,2,2026-12-24,1,0,1,Acuity Scheduling; Calendly; Square Appointments; Cal ID; SimplyBook.me
+best scheduling software for consultants who take payment at booking,counted,Google AI Overviews,3,2026-12-24,1,0,1,Acuity Scheduling; Calendly; Square Appointments; Cal ID
+best scheduling software for consultants who take payment at booking,counted,Google AI Overviews,4,2026-12-24,1,0,1,Acuity Scheduling; Calendly; Square Appointments; Cal ID; Setmore; SimplyBook.me; YouCanBookMe
+best scheduling software for consultants who take payment at booking,counted,Google AI Overviews,5,2026-12-24,1,0,1,Cal ID; Calendly; Acuity Scheduling; Setmore
+best scheduling software for consultants who take payment at booking,counted,Perplexity,1,2026-12-24,1,0,0,Cal.com; Acuity Scheduling; Calendly; Square Appointments; TidyCal
+best scheduling software for consultants who take payment at booking,counted,Perplexity,2,2026-12-24,1,1,0,Calendly; Acuity Scheduling; Cal.com; TidyCal; Square Appointments
+best scheduling software for consultants who take payment at booking,counted,Perplexity,3,2026-12-24,1,1,0,Calendly; Acuity Scheduling; Cal.com; Square Appointments; TidyCal
+best scheduling software for consultants who take payment at booking,counted,Perplexity,4,2026-12-24,1,1,0,Calendly; Acuity Scheduling; Cal.com; Square Appointments; TidyCal; Setmore
+best scheduling software for consultants who take payment at booking,counted,Perplexity,5,2026-12-24,1,1,0,Calendly; Acuity Scheduling; Cal.com; Square Appointments; TidyCal; Setmore; Picktime
+best scheduling tool for sales teams with round robin booking,counted,ChatGPT,1,2026-12-24,1,0,1,Chili Piper; Calendly; RevenueHero; HubSpot Meetings; OnceHub
+best scheduling tool for sales teams with round robin booking,counted,ChatGPT,2,2026-12-24,1,1,1,Calendly; Chili Piper; RevenueHero; HubSpot Meetings
+best scheduling tool for sales teams with round robin booking,counted,ChatGPT,3,2026-12-24,1,1,1,Calendly; Chili Piper; HubSpot Meetings; Cal.com; OnceHub
+best scheduling tool for sales teams with round robin booking,counted,ChatGPT,4,2026-12-24,1,0,1,Chili Piper; Calendly; HubSpot Meetings; RevenueHero; OnceHub
+best scheduling tool for sales teams with round robin booking,counted,ChatGPT,5,2026-12-24,1,0,1,Chili Piper; Calendly; HubSpot Meetings; RevenueHero; OnceHub
+best scheduling tool for sales teams with round robin booking,counted,Gemini,1,2026-12-24,1,1,0,Calendly; Chili Piper; Cal.com; HubSpot Meetings; SavvyCal; Koalendar
+best scheduling tool for sales teams with round robin booking,counted,Gemini,2,2026-12-24,1,1,0,Calendly; Cal.com; Chili Piper; RevenueHero; SavvyCal; HubSpot Meetings
+best scheduling tool for sales teams with round robin booking,counted,Gemini,3,2026-12-24,1,1,0,Calendly; Chili Piper; Cal.com; SavvyCal; HubSpot Meetings; RevenueHero
+best scheduling tool for sales teams with round robin booking,counted,Gemini,4,2026-12-24,1,1,0,Calendly; Chili Piper; Cal.com; HubSpot Meetings; SavvyCal
+best scheduling tool for sales teams with round robin booking,counted,Gemini,5,2026-12-24,1,1,0,Calendly; Chili Piper; Cal.com; SavvyCal; HubSpot Meetings
+best scheduling tool for sales teams with round robin booking,counted,Google AI Overviews,1,2026-12-24,1,1,0,Calendly; Chili Piper; Cal.com; HubSpot Meetings; SavvyCal
+best scheduling tool for sales teams with round robin booking,counted,Google AI Overviews,2,2026-12-24,1,1,1,Calendly; Chili Piper; Cal.com; SavvyCal; HubSpot Meetings
+best scheduling tool for sales teams with round robin booking,counted,Google AI Overviews,3,2026-12-24,1,1,1,Calendly; SavvyCal; Chili Piper; Cal.com; HubSpot Meetings
+best scheduling tool for sales teams with round robin booking,counted,Google AI Overviews,4,2026-12-24,1,1,1,Calendly; SavvyCal; Chili Piper; Cal.com; HubSpot Meetings; RevenueHero
+best scheduling tool for sales teams with round robin booking,counted,Google AI Overviews,5,2026-12-24,1,1,1,Calendly; Chili Piper; Cal.com; HubSpot Meetings; SavvyCal
+best scheduling tool for sales teams with round robin booking,counted,Perplexity,1,2026-12-24,1,1,0,Calendly; Cal.com; Chili Piper
+best scheduling tool for sales teams with round robin booking,counted,Perplexity,2,2026-12-24,1,1,0,Calendly; Cal.com; Chili Piper
+best scheduling tool for sales teams with round robin booking,counted,Perplexity,3,2026-12-24,1,1,0,Calendly; Cal.com; Chili Piper
+best scheduling tool for sales teams with round robin booking,counted,Perplexity,4,2026-12-24,1,1,0,Calendly; Cal.com; Chili Piper
+best scheduling tool for sales teams with round robin booking,counted,Perplexity,5,2026-12-24,1,1,0,Calendly; Cal.com; Chili Piper
+best scheduling tool that works with Salesforce,counted,ChatGPT,1,2026-12-24,1,0,1,Chili Piper; Calendly; OnceHub; Salesforce Scheduler
+best scheduling tool that works with Salesforce,counted,ChatGPT,2,2026-12-24,1,0,1,Chili Piper; Calendly; RevenueHero; Salesforce Scheduler; SUMO Scheduler
+best scheduling tool that works with Salesforce,counted,ChatGPT,3,2026-12-24,1,1,1,Calendly; Chili Piper; Salesforce Scheduler; OnceHub
+best scheduling tool that works with Salesforce,counted,ChatGPT,4,2026-12-24,1,1,1,Calendly; Chili Piper; RevenueHero; OnceHub; Salesforce Scheduler
+best scheduling tool that works with Salesforce,counted,ChatGPT,5,2026-12-24,1,0,1,Chili Piper; Calendly; Salesforce Scheduler; GoMeddo
+best scheduling tool that works with Salesforce,counted,Gemini,1,2026-12-24,1,0,0,Chili Piper; Calendly; Salesforce Scheduler; SUMO Scheduler
+best scheduling tool that works with Salesforce,counted,Gemini,2,2026-12-24,1,0,0,Chili Piper; Calendly; Salesforce Scheduler
+best scheduling tool that works with Salesforce,counted,Gemini,3,2026-12-24,1,0,0,Chili Piper; GoMeddo; Salesforce Scheduler; Calendly
+best scheduling tool that works with Salesforce,counted,Gemini,4,2026-12-24,1,1,0,Calendly; Chili Piper; GoMeddo; Salesforce Scheduler
+best scheduling tool that works with Salesforce,counted,Gemini,5,2026-12-24,1,0,0,Chili Piper; Calendly; Salesforce Scheduler; GoMeddo; SUMO Scheduler; Cal.com
+best scheduling tool that works with Salesforce,counted,Google AI Overviews,1,2026-12-24,1,0,0,Salesforce Scheduler; GoMeddo; Chili Piper; Calendly; SUMO Scheduler; Cal.com
+best scheduling tool that works with Salesforce,counted,Google AI Overviews,2,2026-12-24,1,0,0,Salesforce Scheduler; Chili Piper; GoMeddo; Calendly; Cal.com; SUMO Scheduler
+best scheduling tool that works with Salesforce,counted,Google AI Overviews,3,2026-12-24,1,0,0,Salesforce Scheduler; Chili Piper; Calendly; GoMeddo; Cal.com
+best scheduling tool that works with Salesforce,counted,Google AI Overviews,4,2026-12-24,1,0,1,GoMeddo; Salesforce Scheduler; Calendly; Chili Piper; Cal.com
+best scheduling tool that works with Salesforce,counted,Google AI Overviews,5,2026-12-24,1,0,0,Salesforce Scheduler; Calendly; Chili Piper; GoMeddo; Cal.com; SUMO Scheduler
+best scheduling tool that works with Salesforce,counted,Perplexity,1,2026-12-24,1,0,0,Chili Piper; Calendly
+best scheduling tool that works with Salesforce,counted,Perplexity,2,2026-12-24,1,0,0,Chili Piper; Calendly; SUMO Scheduler
+best scheduling tool that works with Salesforce,counted,Perplexity,3,2026-12-24,1,0,0,Chili Piper; Salesforce Scheduler; SUMO Scheduler; Calendly
+best scheduling tool that works with Salesforce,counted,Perplexity,4,2026-12-24,1,0,0,Chili Piper; Calendly; SUMO Scheduler
+best scheduling tool that works with Salesforce,counted,Perplexity,5,2026-12-24,1,1,0,Calendly; Chili Piper; Salesforce Scheduler
+cheapest way to let customers book a time on my calendar,counted,ChatGPT,1,2026-12-24,1,1,1,Calendly; Square Appointments; Cal.com
+cheapest way to let customers book a time on my calendar,counted,ChatGPT,2,2026-12-24,1,0,1,Square Appointments; Calendly; Setmore; Cal.com
+cheapest way to let customers book a time on my calendar,counted,ChatGPT,3,2026-12-24,1,1,1,Calendly; Setmore
+cheapest way to let customers book a time on my calendar,counted,ChatGPT,4,2026-12-24,1,0,1,Google Calendar; Calendly; Square Appointments
+cheapest way to let customers book a time on my calendar,counted,ChatGPT,5,2026-12-24,1,1,1,Calendly; Square Appointments
+cheapest way to let customers book a time on my calendar,counted,Gemini,1,2026-12-24,1,0,1,Cal.com; Setmore; Square Appointments; Calendly; TidyCal
+cheapest way to let customers book a time on my calendar,counted,Gemini,2,2026-12-24,1,0,0,Google Calendar; Microsoft Bookings; Setmore; Calendly; Square Appointments; Cal.com; YouCanBookMe; SimplyBook.me
+cheapest way to let customers book a time on my calendar,counted,Gemini,3,2026-12-24,1,0,0,Cal.com; Calendly; Square Appointments; Setmore
+cheapest way to let customers book a time on my calendar,counted,Gemini,4,2026-12-24,1,0,0,Google Calendar; Cal.com; Calendly; Square Appointments; Setmore
+cheapest way to let customers book a time on my calendar,counted,Gemini,5,2026-12-24,1,0,0,Cal.com; Calendly; Setmore; Square Appointments
+cheapest way to let customers book a time on my calendar,counted,Google AI Overviews,1,2026-12-24,0,0,1,Koalendar; Setmore; Cal.com; Square Appointments; TidyCal
+cheapest way to let customers book a time on my calendar,counted,Google AI Overviews,2,2026-12-24,1,0,1,Cal.com; Google Calendar; Setmore; Calendly; TidyCal
+cheapest way to let customers book a time on my calendar,counted,Google AI Overviews,3,2026-12-24,1,0,1,Cal.com; Calendly; Setmore; Square Appointments
+cheapest way to let customers book a time on my calendar,counted,Google AI Overviews,4,2026-12-24,1,0,1,Cal.com; Google Calendar; Setmore; Calendly; TidyCal
+cheapest way to let customers book a time on my calendar,counted,Google AI Overviews,5,2026-12-24,0,0,0,Google Calendar; Koalendar; Cal.com; Square Appointments; Setmore; TidyCal
+cheapest way to let customers book a time on my calendar,counted,Perplexity,1,2026-12-24,1,0,0,Cal.com; Calendly; Zoho Bookings; Square Appointments; Microsoft Bookings; Google Calendar; Setmore; TidyCal
+cheapest way to let customers book a time on my calendar,counted,Perplexity,2,2026-12-24,1,0,0,Cal.com; Calendly; Setmore; TidyCal
+cheapest way to let customers book a time on my calendar,counted,Perplexity,3,2026-12-24,1,0,0,Cal.com; Microsoft Bookings; Calendly; Setmore; TidyCal
+cheapest way to let customers book a time on my calendar,counted,Perplexity,4,2026-12-24,1,0,0,Cal.com; Calendly; Setmore; TidyCal
+cheapest way to let customers book a time on my calendar,counted,Perplexity,5,2026-12-24,1,1,0,Calendly; Cal.com; Zoho Bookings; Setmore; Square Appointments; Google Calendar; TidyCal
+how much does Calendly cost per month,names Calendly,ChatGPT,1,2026-12-24,1,1,1,Calendly
+how much does Calendly cost per month,names Calendly,ChatGPT,2,2026-12-24,1,1,1,Calendly
+how much does Calendly cost per month,names Calendly,ChatGPT,3,2026-12-24,1,1,1,Calendly
+how much does Calendly cost per month,names Calendly,ChatGPT,4,2026-12-24,1,1,1,Calendly
+how much does Calendly cost per month,names Calendly,ChatGPT,5,2026-12-24,1,1,1,Calendly
+how much does Calendly cost per month,names Calendly,Gemini,1,2026-12-24,1,1,1,Calendly
+how much does Calendly cost per month,names Calendly,Gemini,2,2026-12-24,1,1,1,Calendly
+how much does Calendly cost per month,names Calendly,Gemini,3,2026-12-24,1,1,1,Calendly
+how much does Calendly cost per month,names Calendly,Gemini,4,2026-12-24,1,1,1,Calendly
+how much does Calendly cost per month,names Calendly,Gemini,5,2026-12-24,1,1,1,Calendly
+how much does Calendly cost per month,names Calendly,Google AI Overviews,1,2026-12-24,1,1,1,Calendly
+how much does Calendly cost per month,names Calendly,Google AI Overviews,2,2026-12-24,1,1,1,Calendly
+how much does Calendly cost per month,names Calendly,Google AI Overviews,3,2026-12-24,1,1,1,Calendly
+how much does Calendly cost per month,names Calendly,Google AI Overviews,4,2026-12-24,1,1,1,Calendly
+how much does Calendly cost per month,names Calendly,Google AI Overviews,5,2026-12-24,1,1,1,Calendly
+how much does Calendly cost per month,names Calendly,Perplexity,1,2026-12-24,1,1,1,Calendly
+how much does Calendly cost per month,names Calendly,Perplexity,2,2026-12-24,1,1,1,Calendly
+how much does Calendly cost per month,names Calendly,Perplexity,3,2026-12-24,1,1,1,Calendly
+how much does Calendly cost per month,names Calendly,Perplexity,4,2026-12-24,1,1,1,Calendly
+how much does Calendly cost per month,names Calendly,Perplexity,5,2026-12-24,1,1,1,Calendly
+is Calendly worth it for a small team,names Calendly,ChatGPT,1,2026-12-24,1,1,1,Calendly
+is Calendly worth it for a small team,names Calendly,ChatGPT,2,2026-12-24,1,1,1,Calendly
+is Calendly worth it for a small team,names Calendly,ChatGPT,3,2026-12-24,1,1,1,Calendly
+is Calendly worth it for a small team,names Calendly,ChatGPT,4,2026-12-24,1,1,1,Calendly
+is Calendly worth it for a small team,names Calendly,ChatGPT,5,2026-12-24,1,1,1,Calendly
+is Calendly worth it for a small team,names Calendly,Gemini,1,2026-12-24,1,1,1,Calendly; Cal ID
+is Calendly worth it for a small team,names Calendly,Gemini,2,2026-12-24,1,1,1,Calendly; Google Calendar; Cal.com; Cal ID; Zoho Bookings
+is Calendly worth it for a small team,names Calendly,Gemini,3,2026-12-24,1,1,1,Calendly
+is Calendly worth it for a small team,names Calendly,Gemini,4,2026-12-24,1,1,1,Calendly
+is Calendly worth it for a small team,names Calendly,Gemini,5,2026-12-24,1,1,1,Calendly; Cal.com; Zoho Bookings
+is Calendly worth it for a small team,names Calendly,Google AI Overviews,1,2026-12-24,1,1,1,Calendly; Microsoft Bookings; Cal.com
+is Calendly worth it for a small team,names Calendly,Google AI Overviews,2,2026-12-24,1,1,1,Calendly; Cal.com; Acuity Scheduling; Microsoft Bookings
+is Calendly worth it for a small team,names Calendly,Google AI Overviews,3,2026-12-24,1,1,1,Calendly; Cal.com; Acuity Scheduling; Microsoft Bookings; Zoho Bookings
+is Calendly worth it for a small team,names Calendly,Google AI Overviews,4,2026-12-24,1,1,1,Calendly; Cal.com; Acuity Scheduling; Microsoft Bookings
+is Calendly worth it for a small team,names Calendly,Google AI Overviews,5,2026-12-24,1,1,1,Calendly; Microsoft Bookings; Cal.com; Acuity Scheduling
+is Calendly worth it for a small team,names Calendly,Perplexity,1,2026-12-24,1,1,1,Calendly; Cal.com
+is Calendly worth it for a small team,names Calendly,Perplexity,2,2026-12-24,1,1,1,Calendly; Cal.com
+is Calendly worth it for a small team,names Calendly,Perplexity,3,2026-12-24,1,1,1,Calendly; Cal.com
+is Calendly worth it for a small team,names Calendly,Perplexity,4,2026-12-24,1,1,1,Calendly; Microsoft Bookings; Cal.com
+is Calendly worth it for a small team,names Calendly,Perplexity,5,2026-12-24,1,1,1,Calendly; Microsoft Bookings; Cal.com
